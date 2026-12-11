@@ -85,7 +85,7 @@
     "eslint-plugin-react": "7.13.0",
     "eslint-watch": "5.1.2",
     "flow-bin": "^0.98.1",
-    "flow-typed": "^2.5.1",
+    "flow-typed": "^4.2.0",
     "gh-pages": "2.0.1",
     "identity-obj-proxy": "3.0.0",
     "jest": "24.8.0",
