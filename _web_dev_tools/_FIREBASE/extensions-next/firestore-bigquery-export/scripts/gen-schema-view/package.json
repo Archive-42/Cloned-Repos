@@ -38,7 +38,7 @@
     "firebase-functions": "^2.2.1",
     "fs-find": "^0.4.0",
     "generate-schema": "^2.6.0",
-    "glob": "7.1.5",
+    "glob": "14.0.6",
     "inquirer": "^6.4.0",
     "sql-formatter": "^2.3.3"
   },
