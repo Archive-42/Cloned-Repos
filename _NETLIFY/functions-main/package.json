@@ -15,7 +15,7 @@
     "@11ty/eleventy-plugin-rss": "^1.0.9",
     "@11ty/eleventy-plugin-syntaxhighlight": "^3.0.6",
     "@node-minify/core": "^6.2.0",
-    "@node-minify/html-minifier": "^6.2.0",
+    "@node-minify/html-minifier": "^11.1.3",
     "@quasibit/eleventy-plugin-schema": "^1.0.0",
     "@quasibit/eleventy-plugin-sitemap": "^2.0.3",
     "dotenv": "^8.2.0",
