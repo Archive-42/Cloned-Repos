@@ -39,7 +39,7 @@
     "gh-pages": "^1.1.0",
     "history": "^4.7.2",
     "html-webpack-exclude-assets-plugin": "0.0.7",
-    "html-webpack-plugin": "2.29.0",
+    "html-webpack-plugin": "5.6.8",
     "jest": "20.0.4",
     "material-components-web": "^4.0.0",
     "object-assign": "4.1.1",
